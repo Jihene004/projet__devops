@@ -1,0 +1,353 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+HTML{
+    scroll-behavior: smooth;
+}
+                  /*NAV*/
+nav{
+    box-shadow: 0 5PX 15PX rgba(0, 0, 0, 0.1);
+    position: sticky;
+    background-color: #771011;
+    height: 80px;
+}
+
+.logo{
+    font-family: "Cinzel Decorative", serif;
+  font-weight: 400;
+  font-style: normal;
+    height: 40px;
+    padding: 15px;
+    font-size: 40px; 
+    color: #F4EFE6;
+}
+.navbutton img{
+    width: 30px;
+    float: right;
+    margin-right: 20px;
+    margin-top: -10px;
+   
+}
+                     /*HERO*/
+.HERO {
+    min-height: 30vh;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem;
+  }
+
+.sideimg img{
+ width: 400px;
+ margin-left: 40px;
+ height: 500px;
+ float: right;
+ border-radius: 15px;
+}
+.intro{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.introtxt h1{
+    font-size: 30px;
+    font-weight: 500;
+    color: black;
+    font-family: "Lora", serif;
+}
+.introtxt p{
+  font-size: 20px;
+  font-family: "Lora", serif;
+  font-weight:400 ;
+  color: #000;
+}
+.Mariposa {
+    font-family: "Cinzel Decorative", serif;
+    font-weight:500;
+    font-size: 30px;
+    color: #771011;
+
+}
+.prenotazione{
+    margin: 50px 0px 0px 200px;
+  }
+.prenotazione a{
+    padding: 8px 35px;
+    border: 1px solid;
+    border-radius: 15px;
+    background-color: #771011;
+    color:#F4EFE6;
+    font-size: 20px;
+    text-decoration: none;
+    font-family: "Lora", serif;
+}
+                     /*PRENOTA ONA*/
+.prenotaona{
+    padding:  0;
+  }
+.bookingcenter{
+    width: 90vw;
+    margin: 0 auto;
+    max-width: 1200px;
+  }
+  .booking{
+    display: flex;
+    gap: 70px;
+  }
+.prenotaona h1{
+    margin: 40px;
+    color: black;
+    font-size: 40px;
+    font-weight: 500;
+    font-family: "Lora", serif;
+    text-align: center;
+    text-decoration: underline
+
+}
+form{
+  width: 60%;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.secondinputs{
+    display: flex;
+    gap: 5px;
+}
+.input{
+    background-color: #D9D9D9;
+    padding: 0.75rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  flex: 1;
+}
+.firstinput{
+   display: flex;
+   flex-direction: column;
+   gap: 5px; 
+}
+.secondinput{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+input::placeholder {
+    font-size: 16px;
+    font-family: "Lora", serif;
+    color: #4F494B;
+  }
+  label {
+    font: 16px;
+    font-family: "Lora", serif;
+    color: #000;
+    font-weight: 400;
+  }
+  
+.submit{
+    display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap:30px ;
+}
+.submit a{
+
+    padding: 10px 40px;
+    border: 1px solid;
+    border-radius: 15px;
+    background-color: #771011;
+    color:#F4EFE6;
+    font-size: 20px;
+    text-decoration: none;
+    text-align: center;
+    font-family: "Lora", serif;
+}
+.side2img img{
+    width: 400px;
+    height: 500px;
+    border-radius: 15px;
+   }
+                      /*MENU*/
+.menu{
+    width: 90vw;
+    margin: 0 auto;
+    margin-top: 100px;
+    padding: 2rem 0;
+    max-width: 1170px;
+}
+.menu h1 {
+    color: #11142d;
+    font-size: 40px;
+    font-weight: 500;
+    font-family: "Lora", serif;
+    text-align: center;
+    text-decoration: underline;
+  }
+  .sections{
+    display: flex;
+    justify-content: space-evenly;
+  }
+  .sections a{
+    margin: 50px;
+    width: 300px;
+    border-radius: 15px;
+    font-size: 20px;
+    font-weight: 500;
+    background-color: #77101199 ;
+    color: #F4EFE6;
+    text-decoration: none;
+    text-align: center;
+    font-family: "Lora", serif;
+  }
+  .pizza{
+    display: flex;
+    justify-content: space-evenly;
+
+  }
+  .card{
+      margin: 40px;
+     text-align: center; 
+  }
+.cardimg{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.cardimg img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+.cardtext{
+    width: 200px;
+    height: 240px;
+    border-radius: 15px;
+    margin-top:-170px;
+    padding: 10px;
+    background-color: #0000004D;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    justify-content: end;
+
+}
+.cardtext h3{
+color:#F4EFE6;
+  font-size: 20px;
+  font-weight: 500;
+  font-family: "Lora", serif;
+  text-decoration: underline;
+}
+.cardtext p{
+    font-size: 16px;
+    font-family: "Lora", serif;
+  line-height: 1;
+  color: #F4EFE6;
+}
+.cardtext span{
+    color: #771011;
+}
+                  /*ABOUT US*/
+.aboutus{
+  height: 100vh;
+  background-image: url(ABOUTUS.jpeg);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+}
+.abouttext {
+    display: flex;
+    flex-direction: column;
+    width: 800px;
+    height: 400px;
+    gap: 40px;
+    padding: 30px;
+    text-align: center;
+    background-color: #D9D9D9B4;
+    border-radius: 15px;
+    color: #F4EFE6;
+  }
+  .abouttext h1{
+    max-width: 12000px;
+   font-size: 40px;
+   color:#F4EFE6;
+   font-family:"Lora", serif ;
+   font-weight: 500;
+  }
+  .abouttext p{
+    max-width:1200px;
+  font-size:20px ;
+  color: #F4EFE6;
+  font-family:"Lora", serif;
+  font-weight: 500;
+  }
+  .Mariposaa {
+    font-family: "Cinzel Decorative", serif;
+    font-weight:700;
+    font-size: 20px;
+
+}
+                /*FOOTER*/
+footer{
+    box-shadow: 0 5PX 15PX rgba(0, 0, 0, 0.1);
+    position: sticky;
+    background-color: #771011;
+    height: 200px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.footimg{
+    width: 100%;
+    height: 40%;
+    object-fit: cover;
+   text-align: center;
+
+}
+.footimg img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+}
+.links{
+    margin: 0;
+    display: flex;
+    justify-content: space-evenly;
+}
+.links a{
+    font-size: 12px;
+    font-weight: 400;
+    color: #F4EFE6;
+    text-decoration: none;
+    text-align: center;
+    font-family: "Lora", serif;
+}
+hr{
+    border: none;
+    border-top: 1px solid #F4EFE6;
+    margin-top: 15px;
+    margin-bottom: 50px;
+    
+}
+  footer p{
+    color: #F4EFE6;
+    font-size: 10px;
+    font-weight: 400px;
+    font-family: "Lora", serif;
+    text-align: center;
+  }
+
+ 
+ 
