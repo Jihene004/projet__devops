@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Contact – Mariposa</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+<style>
+/* NAVBAR */
+nav {
+    background-color: #771011;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+.logo {
+    font-family: "Cinzel Decorative", serif;
+    font-size: 40px;
+    color: #F4EFE6;
+}
+.navbutton {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+}
+.navbutton img {
+    width: 30px;
+    cursor: pointer;
+}
+
+/* HERO / CONTACT STYLE */
+.HERO {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    padding: 30px 80px;
+    background-image: url('resto.jpg'); /* image en arrière-plan */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    flex-wrap: wrap;
+}
+
+.HERO::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255,255,255,0.7); /* voile blanc semi-transparent */
+    z-index: 1;
+}
+
+/* FORMULAIRE */
+.intro {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 420px;
+    padding-right:100px;
+    margin-left: 0;
+    position: relative;
+    z-index: 2;
+}
+
+.introtxt h1 {
+    font-size: 28px;
+    font-weight: 500;
+    color: black;
+    font-family: "Lora", serif;
+}
+.introtxt p {
+    font-size: 18px;
+    font-family: "Lora", serif;
+    font-weight: 400;
+    color: #000;
+}
+.Mariposa {
+    font-family: "Cinzel Decorative", serif;
+    font-weight: 700;
+    font-size: 28px;
+    color: #771011;
+}
+
+/* CONTACT FORM */
+.contact-box {
+    background-color: rgba(255,255,255,0.95);
+    padding: 50px;
+    border-radius: 15px;
+    border: 4px solid #771011;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-box div {
+    margin-bottom: 15px;
+}
+
+.contact-box label {
+    font-weight: 700;
+    color: #771011;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.contact-box input,
+.contact-box textarea {
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid #771011;
+    font-family: "Lora", serif;
+    font-size: 16px;
+    width: 100%;
+}
+.contact-box textarea {
+    resize: none;
+}
+.contact-box button {
+    padding: 12px;
+    background-color: #771011;
+    color: #F4EFE6;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    cursor: pointer;
+    font-family: "Lora", serif;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+.contact-box button:hover {
+    background-color: #A31D1D;
+}
+
+/* TEXTE SUR IMAGE À DROITE */
+.hero-text {
+    position: absolute;
+    top: 60%; /* <-- descendu plus bas */
+    right: 80px;
+    transform: translateY(-50%);
+    max-width: 450px;
+    color: #771011;
+    font-family: "Lora", serif;
+    background-color: rgba(255,255,255,0.7);
+    padding: 30px;
+    border-radius: 15px;
+    border: 4px solid #771011;
+    z-index: 2;
+}
+
+.hero-text h2 {
+    font-family: "Cinzel Decorative", serif;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+    /* NAVBAR DEROULANT */
+    nav {
+        background-color: #771011;
+        height: 80px;
+        display: flex;
+        align-items: center;
+        padding: 0 20px;
+    }
+    .logo {
+        font-family: "Cinzel Decorative", serif;
+        font-size: 40px;
+        color: #F4EFE6;
+    }
+    .navmenu {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+    .navmenu a {
+        text-decoration: none;
+        color: #F4EFE6;
+        font-family: "Lora", serif;
+        font-size: 18px;
+        padding: 8px 20px;
+        border-radius: 12px;
+        transition: 0.3s;
+    }
+    .navmenu a:hover {
+        background-color: #A31D1D;
+    }
+    .dropdown {
+        position: relative;
+    }
+    .dropdown-content {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background-color: #771011;
+        border-radius: 12px;
+        min-width: 160px;
+        flex-direction: column;
+        z-index: 1;
+    }
+    .dropdown-content a {
+        color: #F4EFE6;
+        padding: 10px 16px;
+        text-decoration: none;
+        display: block;
+    }
+    .dropdown-content a:hover {
+        background-color: #A31D1D;
+    }
+    .dropdown:hover .dropdown-content {
+        display: flex;
+    }
+/* RESPONSIVE */
+@media screen and (max-width: 900px) {
+    .HERO {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+    .hero-text {
+        position: static;
+        transform: none;
+        margin-top: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+ <nav>
+        <div class="logo">Mariposa</div>
+
+        <div class="navmenu">
+            <a href="HOME.html">Home</a>
+            <a href="team.html">team</a>
+
+            <div class="dropdown">
+                <a href="#">Join the family ▼</a>
+                <div class="dropdown-content">
+                    <a href="PRENOTAZIONE.html">Prenotazione</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+
+            <a href="#aboutus">About Us</a>
+        </div>
+    </nav>
+
+
+<section class="HERO">
+    <!-- Formulaire à gauche -->
+    <div class="intro">
+        <div class="introtxt">
+            <h1>Contattaci su <span class="Mariposa">Mariposa</span></h1>
+            <p>Compila il modulo qui accanto e ti risponderemo al più presto per prenotazioni o informazioni.</p>
+        </div>
+
+        <div class="contact-box">
+            <form>
+                <div>
+                    <label>Nome e Cognome</label>
+                    <input type="text" placeholder="Inserisci il tuo nome">
+                </div>
+
+                <div>
+                    <label>Email</label>
+                    <input type="email" placeholder="Inserisci la tua email">
+                </div>
+
+                <div>
+                    <label>Messaggio</label>
+                    <textarea rows="5" placeholder="Scrivi qui il tuo messaggio"></textarea>
+                </div>
+
+                <button type="submit">Invia</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Texte sur image à droite -->
+    <div class="hero-text">
+        <h2>Benvenuti da Mariposa</h2>
+        <p>
+            Scoprite un'esperienza culinaria unica, dove ogni piatto è preparato con passione e servito con eleganza. 
+            Godetevi l'atmosfera accogliente e lasciatevi guidare dai nostri esperti nella scelta delle specialità.
+        </p>
+    </div>
+</section>
+
+</body>
+</html>

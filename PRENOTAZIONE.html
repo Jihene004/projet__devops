@@ -1,61 +1,129 @@
 <!DOCTYPE html>
 <html>
-<head>
-    <meta charset="utf-8">
-    <title>Prenotazione - Mariposa</title>
+    <head>
+        <meta charset="utf-8">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css"/>        
+       <title>Fancy Restaurant</title>
 
-    <!-- FONTS -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+        <style>
+    /* NAVBAR DEROULANT */
+    nav {
+        background-color: #771011;
+        height: 80px;
+        display: flex;
+        align-items: center;
+        padding: 0 20px;
+    }
+    .logo {
+        font-family: "Cinzel Decorative", serif;
+        font-size: 40px;
+        color: #F4EFE6;
+    }
+    .navmenu {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+    .navmenu a {
+        text-decoration: none;
+        color: #F4EFE6;
+        font-family: "Lora", serif;
+        font-size: 18px;
+        padding: 8px 20px;
+        border-radius: 12px;
+        transition: 0.3s;
+    }
+    .navmenu a:hover {
+        background-color: #A31D1D;
+    }
+    .dropdown {
+        position: relative;
+    }
+    .dropdown-content {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background-color: #771011;
+        border-radius: 12px;
+        min-width: 160px;
+        flex-direction: column;
+        z-index: 1;
+    }
+    .dropdown-content a {
+        color: #F4EFE6;
+        padding: 10px 16px;
+        text-decoration: none;
+        display: block;
+    }
+    .dropdown-content a:hover {
+        background-color: #A31D1D;
+    }
+    .dropdown:hover .dropdown-content {
+        display: flex;
+    }
+    </style>
+    </head>
 
-    <link rel="stylesheet" href="style.css"/>
-</head>
+    <body>
+        <nav>
+        <div class="logo">Mariposa</div>
 
-<body>
+        <div class="navmenu">
+            <a href="HOME.html">Home</a>
+            <a href="team.html">team</a>
 
-<!--- NAV --->
-<nav>
-    <div class="logo">Mariposa</div>
-    <div class="navbutton">
-        <img src="img/navbutton.png" alt="menu">
-    </div>
-</nav>
+            <div class="dropdown">
+                <a href="#">Join the family ▼</a>
+                <div class="dropdown-content">
+                    <a href="PRENOTAZIONE.html">Prenotazione</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
 
-<!----- PRENOTAZIONE ----->
-<section class="prenotaona">
+            <a href="#aboutus">About Us</a>
+        </div>
+    </nav>
+
+
+<!-----PRENOTA ONA----->
+<section  class="prenotaona">
     <div class="bookingcenter">
-
-        <h1>PRENOTAZIONE</h1>
-
-        <div class="booking">
-
-            <form>
+    <h1>PRENOTA ONA</h1>
+    <div class="booking">
+    <form>
                 <div class="firstinput">
-                    <label>Inserisci Il Tuo Nome</label>
-                    <input type="text" placeholder="Nome" class="input">
+                    <label>Entrez votre nom</label>
+                    <input type="text" placeholder="Nom" class="input">
                 </div>
 
                 <div class="firstinput">
-                    <label>Inserisci Il Tuo Numero</label>
-                    <input type="text" placeholder="Numero" class="input">
+                    <label>Entrez votre numéro</label>
+                    <input type="text" placeholder="Numéro" class="input">
                 </div>
 
                 <div class="secondinputs">
                     <div class="secondinput">
-                        <label>La Data</label>
+                        <label>La Date</label>
                         <input type="date" class="input">
                     </div>
 
                     <div class="secondinput">
-                        <label>L'Ora</label>
+                        <label>L'heure</label>
                         <input type="time" class="input">
                     </div>
                 </div>
 
                 <div class="firstinput">
-                    <label>Posizione Del Tavolo</label>
-                    <input type="text" placeholder="Tavolo" class="input">
+                    <label>Position de la table</label>
+                    <input type="text" placeholder="Table" class="input">
                 </div>
 
                 <div class="submit">
@@ -64,13 +132,12 @@
 
             </form>
 
-            <div class="side2img">
-                <img src="img/prenotaimg.jpeg" alt="">
-            </div>
-
-        </div>
+    <div class="side2img">
+    <img src="img/prenotaimg.jpeg" alt="image">
     </div>
+</div>
+</div>
 </section>
 
-</body>
+    </body>
 </html>

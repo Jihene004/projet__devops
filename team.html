@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Team – Mariposa</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"/> 
+
+<style>
+/* PAGE STYLE */
+body {
+    margin: 0;
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+h1 {
+    font-family: "Cinzel Decorative", serif;
+    text-align: center;
+    color: #771011;
+    margin-top: 30px;
+}
+.team-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 30px;
+    flex-wrap: wrap; /* pour que les membres se repositionnent sur petits écrans */
+}
+.member {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    border-radius: 12px;
+    border: 4px solid #771011;
+}
+.member img {
+    width: 100%;
+    border-radius: 10px;
+}
+.member h2 {
+    font-family: "Cinzel Decorative", serif;
+    color: #771011;
+}
+    /* NAVBAR DEROULANT */
+    nav {
+        background-color: #771011;
+        height: 80px;
+        display: flex;
+        align-items: center;
+        padding: 0 20px;
+    }
+    .logo {
+        font-family: "Cinzel Decorative", serif;
+        font-size: 40px;
+        color: #F4EFE6;
+    }
+    .navmenu {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+    .navmenu a {
+        text-decoration: none;
+        color: #F4EFE6;
+        font-family: "Lora", serif;
+        font-size: 18px;
+        padding: 8px 20px;
+        border-radius: 12px;
+        transition: 0.3s;
+    }
+    .navmenu a:hover {
+        background-color: #A31D1D;
+    }
+    .dropdown {
+        position: relative;
+    }
+    .dropdown-content {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background-color: #771011;
+        border-radius: 12px;
+        min-width: 160px;
+        flex-direction: column;
+        z-index: 1;
+    }
+    .dropdown-content a {
+        color: #F4EFE6;
+        padding: 10px 16px;
+        text-decoration: none;
+        display: block;
+    }
+    .dropdown-content a:hover {
+        background-color: #A31D1D;
+    }
+    .dropdown:hover .dropdown-content {
+        display: flex;
+    }
+    </style>
+</style>
+</head>
+
+<body>
+
+ <nav>
+        <div class="logo">Mariposa</div>
+
+        <div class="navmenu">
+            <a href="HOME.html">Home</a>
+            <a href="team.html">team</a>
+
+            <div class="dropdown">
+                <a href="#">Join the family ▼</a>
+                <div class="dropdown-content">
+                    <a href="PRENOTAZIONE.html">Prenotazione</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+
+            <a href="#aboutus">About Us</a>
+        </div>
+    </nav>
+
+
+<h1>Il Nostro Team</h1>
+
+<div class="team-container">
+    <div class="member">
+        <img src="img/cuisinier.jpg" alt="Marco Rossi">
+        <h2>Marco Rossi</h2>
+        <p>Chef principale</p>
+    </div>
+
+    <div class="member">
+        <img src="img/cuisiniere.jpg" alt="Anna Bianchi">
+        <h2>Anna Bianchi</h2>
+        <p>Chef 2</p>
+    </div>
+
+    <div class="member">
+        <img src="img/serveur.jpg" alt="Max Conti">
+        <h2>Max Conti</h2>
+        <p>Manager di sala</p>
+    </div>
+
+    <!-- Nouveau membre ajouté -->
+    <div class="member">
+        <img src="img/patissier.jpg" alt="Luca Verdi">
+        <h2>Luca Verdi</h2>
+        <p>Paticiera</p>
+    </div>
+</div>
+
+</body>
+</html>
